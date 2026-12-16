@@ -1,10 +1,10 @@
 ## Maturity Level 1
 
-- [ ] [Data quality business rules](https://maturity.ekgf.org/pillar/data/data-governance/classification-management/)
+- [ ] [Data quality business rules](https://ekgf.org/maturity/pillar/data/data-governance/classification-management/)
       (conditions) have been defined, documented and, verified by _subject matter experts (SMEs)_ 
       (process for evaluation and acceptance defined)
-- [ ] Business rules are aligned with in-scope [use cases](https://method.ekgf.org/concept/use-case)
-      and specific [user stories](https://method.ekgf.org/concept/story)
+- [ ] Business rules are aligned with in-scope [use cases](https://ekgf.org/method/concept/use-case)
+      and specific [user stories](https://ekgf.org/method/concept/story)
 - [ ] Business rules are standardized and registered into a repository with a defined mechanism for
       logging additions and performing updates
 

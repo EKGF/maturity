@@ -58,4 +58,4 @@ The EKG's ability to facilitate backup and recovery, ensure high availability an
 guide disaster recovery planning, support incident response, and provide training and
 awareness contributes to a resilient and continuous operation of the EKG ecosystem.
 
-[^method]: See also EKGF Method at https://method.ekgf.org
+[^method]: See also EKGF Method at https://ekgf.org/method/

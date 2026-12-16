@@ -6,18 +6,18 @@ Leaders must also assess the external environment, including market trends, comp
 and regulatory changes, to determine how best to position the organization for success.
 
 As part of the wider business strategy, the organization should select a number of strategic 
-[purposeful business themes](https://principles.ekgf.org/theme/) such as 
-[Transparency](https://principles.ekgf.org/theme/transparency/),
-[Accountability](https://principles.ekgf.org/theme/accountability/),
-[Digital Assets](https://principles.ekgf.org/theme/digital-assets/) or
-[Composable Business](https://principles.ekgf.org/theme/composable-business/),
+[purposeful business themes](https://ekgf.org/principles/theme/) such as 
+[Transparency](https://ekgf.org/principles/theme/transparency/),
+[Accountability](https://ekgf.org/principles/theme/accountability/),
+[Digital Assets](https://ekgf.org/principles/theme/digital-assets/) or
+[Composable Business](https://ekgf.org/principles/theme/composable-business/),
 that drive all further decision-making for a given period of time. 
 These themes are high-level concepts that align with the organization's overall mission and provide 
 a clear direction for its data-centric initiatives.
 
 Once the business capabilities are identified, it's important to translate them into
-[use cases](https://method.ekgf.org/concept/use-case/) that can drive business value. 
-This is where the [Use Case Tree (UCT) format](https://method.ekgf.org/concept/use-case-tree/)
+[use cases](https://ekgf.org/method/concept/use-case/) that can drive business value. 
+This is where the [Use Case Tree (UCT) format](https://ekgf.org/method/concept/use-case-tree/)
 comes in. 
 The UCT is a tree-like structure that organizes the identified use cases into a hierarchy, 
 allowing for a clear understanding of how each use case contributes to the overall business objectives.
@@ -42,8 +42,8 @@ and providing employees with the resources and support they need to innovate and
 
 Overall, an EKG-based organizational strategy requires a modern data-centric approach that 
 considers the interdependencies between data, people, and technology. 
-By leveraging the power of an EKG, the [EKGF Method](https://method.ekgf.org), semantic technologies,
-[purposeful business themes](https://principles.ekgf.org/theme/), and the concept of composable business[^gartner], organizations can 
+By leveraging the power of an EKG, the [EKGF Method](https://ekgf.org/method/), semantic technologies,
+[purposeful business themes](https://ekgf.org/principles/theme/), and the concept of composable business[^gartner], organizations can 
 unlock the full potential of their business capabilities and position themselves to 
 thrive in a rapidly changing business landscape.
 

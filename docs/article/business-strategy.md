@@ -3,7 +3,7 @@ title: Business Strategy
 summary: Business Strategy
 authors:
   - Carlos Tubbax 
-some_url: https://maturity.ekgf.org/article/business-strategy/
+some_url: https://ekgf.org/maturity/article/business-strategy/
 ---
 
 Antwerp, 2021, [Carlos Tubbax](../about/author/carlos-tubbax.md).

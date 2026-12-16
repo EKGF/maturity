@@ -6,8 +6,8 @@
 
 ## Articles
 
-- Overseeing the [EKG Principles](https://principles.ekgf.org)
-- Overseeing the [EKG Catalog](https://catalog.ekgf.org)
-- Overseeing the [EKG Method](https://method.ekgf.org)
-- Overseeing the overall structure of the [EKG Maturity Model](https://maturity.ekgf.org)
+- Overseeing the [EKG Principles](https://ekgf.org/principles/)
+- Overseeing the [EKG Catalog](https://ekgf.org/catalog/)
+- Overseeing the [EKG Method](https://ekgf.org/method/)
+- Overseeing the overall structure of the [EKG Maturity Model](https://ekgf.org/maturity/)
 

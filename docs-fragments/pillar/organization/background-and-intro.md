@@ -161,4 +161,4 @@ for scaling the EKG to its highest levels of maturity.
 This comprehensive understanding enables effective integration, collaboration, and knowledge sharing 
 within the organization, maximizing the potential of the EKG and fostering a knowledge-based economy.
 
-[^method]: See also "EKGF Method" at https://method.ekgf.org
+[^method]: See also "EKGF Method" at https://ekgf.org/method/

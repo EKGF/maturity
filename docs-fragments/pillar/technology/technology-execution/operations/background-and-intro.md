@@ -102,4 +102,4 @@ maintenance, security, performance monitoring, and continuous improvement of the
 The goal is to ensure that the EKG is reliable, efficient, secure, 
 and able to meet the organization's needs.
 
-[^method]: See also EKGF Method at https://method.ekgf.org
+[^method]: See also EKGF Method at https://ekgf.org/method/

@@ -7,14 +7,14 @@ based source documents of EKG Maturity, the Maturity Model for the EKG.
 
 ## Website
 
-The content in this repository is used to generate a website ([https://maturity.ekgf.org](https://maturity.ekgf.org))
+The content in this repository is used to generate a website ([https://ekgf.org/maturity/](https://ekgf.org/maturity/))
 using [GraphArch](https://github.com/EKGF/grapharch).
 The authored Markdown is in [docs](./docs) and [docs-fragments](./docs-fragments).
 The RDF model is in [metadata](./metadata).
 
 ## License
 
-[![GitHub](https://img.shields.io/github/license/EKGF/ekg-maturity?style=for-the-badge)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![GitHub](https://img.shields.io/github/license/EKGF/maturity?style=for-the-badge)](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ```text
 Copyright (c) 2026 EDMCouncil Inc., d/b/a Enterprise Data Management Association ("EDMA")
@@ -72,7 +72,7 @@ a change into this repository.
 
 ## Github
 
-This repository resides on GitHub as https://github.com/EKGF/ekg-maturity.
+This repository resides on GitHub as https://github.com/EKGF/maturity.
 
 ### How to clone?
 
@@ -86,7 +86,7 @@ How to create a clone of the GitHub repo:
 
 ```shell
 cd ~ # go to your home directory or the directory where you want your git clones to be
-git clone https://github.com/EKGF/ekg-maturity
+git clone https://github.com/EKGF/maturity
 cd ekg-maturity
 make install
 ```

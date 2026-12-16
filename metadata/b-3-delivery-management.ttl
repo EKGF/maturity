@@ -1,4 +1,4 @@
-@base <https://maturity.ekgf.org/id/> .
+@base <https://ekgf.org/maturity/id/> .
 @prefix rdf:       <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs:      <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:       <http://www.w3.org/2001/XMLSchema#> .
@@ -45,7 +45,7 @@
 <capability-delivery-management-ekg-platform-team>
   a                      ekgmm:Capability ;
   rdfs:label             "EKG/Platform Team" ;
-  rdfs:comment           "Requirements and accountabilities for managing the [EKG/Platform](https://method.ekgf.org/vocab/ekg-platform/)." ;
+  rdfs:comment           "Requirements and accountabilities for managing the [EKG/Platform](https://ekgf.org/method/vocab/ekg-platform/)." ;
   ekgmm:iriLocalName     "ekg-platform-team" ;
   ekgmm:inArea           <capability-area-delivery-management> ;
   ekgmm:capabilityNumber "B.3.5" ;

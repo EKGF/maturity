@@ -7,7 +7,7 @@ authors:
     - Carlos Tubbax
     - Pete Rivett
 date: 2022-03-09
-some_url: https://maturity.ekgf.org/article/meta-maturity-model/
+some_url: https://ekgf.org/maturity/article/meta-maturity-model/
 ---
 
 This is a work-in-progress article documenting our current thinking about

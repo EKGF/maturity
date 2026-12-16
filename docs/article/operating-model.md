@@ -3,7 +3,7 @@ title: Operating Model
 summary: Operating Model
 authors:
   - Carlos Tubbax
-some_url: https://maturity.ekgf.org/article/operating-model/
+some_url: https://ekgf.org/maturity/article/operating-model/
 ---
 
 Antwerp, 2021, [Carlos Tubbax](../about/author/carlos-tubbax.md).

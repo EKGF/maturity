@@ -13,10 +13,6 @@ concurrency:
   group: maturity-pages-${{ github.ref }}
   cancel-in-progress: true
 
-env:
-  # Use the generator revision verified for the Method site.
-  GRAPHARCH_REVISION: 78938c986f68ba9b2fe21353075546e263686139
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -29,28 +25,14 @@ jobs:
           path: maturity
           persist-credentials: false
 
-      - name: Check out the pinned GraphArch generator
-        uses: actions/checkout@v7
+      - name: Install the latest verified GraphArch release
+        id: grapharch
+        uses: EKGF/grapharch/.github/actions/grapharch@latest
         with:
-          repository: EKGF/grapharch
-          ref: ${{ env.GRAPHARCH_REVISION }}
-          path: grapharch-tool
-          persist-credentials: false
+          mode: install
 
-      - name: Set up Rust
-        uses: actions-rust-lang/setup-rust-toolchain@v2
-        with:
-          rust-src-dir: grapharch-tool
-
-      - name: Install native compiler dependencies
-        run: sudo apt-get update && sudo apt-get install -y clang libclang-dev pkg-config libssl-dev
-
-      - name: Set up PlantUML
-        uses: ./grapharch-tool/.github/actions/setup-plantuml
-
-      - name: Build GraphArch
-        working-directory: grapharch-tool
-        run: cargo build --locked --release --bin grapharch
+      - name: Install PDF inspection tools
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
 
       - name: Generate the Maturity site and PDF
         working-directory: maturity
@@ -70,9 +52,9 @@ jobs:
             exit 1
           fi
           GRAPHARCH_REPOSITORY_PROFILES="$policy" \
-            make docs-build GRAPHARCH=../grapharch-tool/target/release/grapharch
+            make docs-build GRAPHARCH="${{ steps.grapharch.outputs.binary-path }}"
 
-      - name: Verify the site layout and package the custom domain
+      - name: Verify the site layout for ekgf.org/maturity/
         working-directory: maturity
         run: |
           site=output/grapharch/maturity
@@ -83,8 +65,7 @@ jobs:
           test -f "$site/repository/contributors/index.html" &&
           test -f "$site/repository/history/index.html" &&
           test -f "$site/sitemap.xml" &&
-          test ! -e "$site/data/index.html" &&
-          cp CNAME "$site/CNAME"
+          test ! -e "$site/data/index.html"
 
       - name: Retain the site for review and deployment
         uses: actions/upload-pages-artifact@v5

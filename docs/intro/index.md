@@ -73,7 +73,7 @@ Rather than building independent applications, you build *use cases* in the EKG.
 Each use case becomes a logical component that shares data, semantics, and
 governance with every other use case.
 
-The [Use Case Tree](https://method.ekgf.org/concept/use-case/) methodology
+The [Use Case Tree](https://ekgf.org/method/concept/use-case/) methodology
 breaks down strategic objectives into implementable components. For each
 component, you can assess whether your organization has the maturity to
 deliver it---and what capabilities need development if it doesn't.

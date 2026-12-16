@@ -76,7 +76,7 @@ and decision-making processes.
    efforts and facilitates collaboration, decision-making, and alignment 
    across the organization.
 
-By adopting a use case-driven approach (see [EKG Method](https://method.ekgf.org)
+By adopting a use case-driven approach (see [EKG Method](https://ekgf.org/method/)
 and clearly linking data integration projects to specific use cases within the EKG,
 organizations can establish a strong foundation for data integration initiatives. 
 This enables focused, purposeful, and traceable data integration efforts, 
