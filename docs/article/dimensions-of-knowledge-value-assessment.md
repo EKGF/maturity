@@ -4,7 +4,7 @@ summary: Dimensions of Knowledge Value Assessment
 authors:
 - Carl Mattocks
 date: 2022-06-01
-some_url: https://maturity.ekgf.org/article/dimensions-of-knowledge-value-assessment/
+some_url: https://ekgf.org/maturity/article/dimensions-of-knowledge-value-assessment/
 ---
 # Dimensions of Knowledge Value Assessment
 
@@ -137,7 +137,7 @@ As concluded in a knowledge metrics survey by Matošková[^5],
 it seems sensible to employ Knowledge as an Asset measurement
 that enhance _Intellectual Capital objectivity_ and 
 _Value Creation transparency_. 
-Such as, create a [Use Case Tree](https://method.ekgf.org)
+Such as, create a [Use Case Tree](https://ekgf.org/method/)
 for Intellectual Capital measurement that may include - Knowledge Graph Identifier; 
 Stakeholder Awareness : System Measure : Output Measure : 
 Outcome Measure : Economic Asset Measure .

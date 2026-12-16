@@ -4,7 +4,7 @@ summary: Introducing the EKG Matrix Plot & KGI Value
 authors:
 - Carl Mattocks
 date: 2022-03-06
-some_url: https://maturity.ekgf.org/article/introducing-kgi/
+some_url: https://ekgf.org/maturity/article/introducing-kgi/
 ---
 
 New Jersey, 2021, [Carl Mattocks](../about/author/carl-mattocks.md)
@@ -34,7 +34,7 @@ Pillars --- e.g. Organization, Data and Technology.
 
     Common vector elements are required to compute the sum of two or more Dimensions
 
-Business Use Case – [**Enterprise Initiative Prioritization**](https://catalog.ekgf.org//use-case/other/enterprise-initiative-prioritization/)<br/>
+Business Use Case – [**Enterprise Initiative Prioritization**](https://ekgf.org/catalog//use-case/other/enterprise-initiative-prioritization/)<br/>
 EKG Matrix plot identifies Dimension/Pillar Maturity Levels:  2, 2, 3, 3, 2, 2
 
 | D/P | D/P | D/P | D/P | D/P | D/P |
@@ -43,7 +43,7 @@ EKG Matrix plot identifies Dimension/Pillar Maturity Levels:  2, 2, 3, 3, 2, 2
 | xXx | xXx |     |     | xXx | xXx |
 |     |     |     |     |     |     |
 
-Business Use Case – [**Merger and Acquisition Evaluation and Integration**](https://catalog.ekgf.org/use-case/other/merger-and-acquisition-evaluation-and-integration/)<br/>
+Business Use Case – [**Merger and Acquisition Evaluation and Integration**](https://ekgf.org/catalog/use-case/other/merger-and-acquisition-evaluation-and-integration/)<br/>
 EKG Matrix plot identifies Dimension/Pillar Maturity Levels:  3, 3, 4, 3, 3, 3
 
 | D/P | D/P | D/P | D/P | D/P | D/P |
@@ -53,7 +53,7 @@ EKG Matrix plot identifies Dimension/Pillar Maturity Levels:  3, 3, 4, 3, 3, 3
 |     |     |     |     |     |     |
 |     |     |     |     |     |     |
 
-Business Use Case – [**Identify Redundant Vendor Contracts**](https://catalog.ekgf.org/use-case/other/identify-redundant-vendor-contracts/)<br/>
+Business Use Case – [**Identify Redundant Vendor Contracts**](https://ekgf.org/catalog/use-case/other/identify-redundant-vendor-contracts/)<br/>
 EKG Matrix plot identifies Dimension/Pillar Maturity Levels:  3, 3, 3, 3, 4, 3 
 
 | D/P | D/P | D/P | D/P | D/P | D/P |

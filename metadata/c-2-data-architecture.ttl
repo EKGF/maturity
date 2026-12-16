@@ -1,4 +1,4 @@
-@base <https://maturity.ekgf.org/id/> .
+@base <https://ekgf.org/maturity/id/> .
 @prefix rdf:       <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs:      <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:       <http://www.w3.org/2001/XMLSchema#> .
@@ -37,7 +37,7 @@
     identify synonyms and link business content to technical definitions.
     Agreement on granular meaning by involved stakeholders is essential to managing conceptual nuance across
     shared applications and linked processes.
-    The business terms used are determined by the [use case](https://method.ekgf.org/concept/use-case/) or context.
+    The business terms used are determined by the [use case](https://ekgf.org/method/concept/use-case/) or context.
   """
 .
 
@@ -54,7 +54,7 @@
     The inventory contains information about what data exists, where it resides ("data-at-rest"),
     responsible parties, upstream/downstream usage, how it moves ("data-in-motion"),
     classifications, quality designations, availability, and other useful metrics.
-    (See also [Self-describing Datasets (SDDs)](https://principles.ekgf.org/vocab/sdd/)).
+    (See also [Self-describing Datasets (SDDs)](https://ekgf.org/principles/vocab/sdd/)).
     The contents are cataloged at physical, logical, and business levels using defined 
     organizational standards.
     Consistently documenting data is the backbone of an effective data management program.

@@ -1,11 +1,11 @@
 ## Maturity Level 1
 
-- [ ] Business terms for [EKG use cases](https://method.ekgf.org/concept/use-case/) are captured
+- [ ] Business terms for [EKG use cases](https://ekgf.org/method/concept/use-case/) are captured
       and mapped to an ontology (possibly as simple labels)
 
 ## Maturity Level 2
 
-- [ ] Relevant terms (for [EKG use cases](https://method.ekgf.org/concept/use-case/)) are associated 
+- [ ] Relevant terms (for [EKG use cases](https://ekgf.org/method/concept/use-case/)) are associated 
       with the use case independently of their corresponding ontologies
 
 ## Maturity Level 3

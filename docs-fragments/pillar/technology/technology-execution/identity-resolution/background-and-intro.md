@@ -26,4 +26,4 @@ By following these practices, organizations can establish a robust and consisten
 identification framework within their EKG, promoting data integrity, interoperability,
 and long-term resolvability.
 
-[^principles]: The [10 EKG principles](https://principles.ekgf.org/principle/#__tabbed_1_2)
+[^principles]: The [10 EKG principles](https://ekgf.org/principles/principle/#__tabbed_1_2)

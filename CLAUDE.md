@@ -7,7 +7,7 @@ working with code in this repository.
 
 EKG Maturity is the Maturity Model for the Enterprise Knowledge Graph
 (EKG). The repository contains Markdown-based documentation that
-generates a website at https://maturity.ekgf.org using GraphArch.
+generates a website at https://ekgf.org/maturity/ using GraphArch.
 
 ## Build commands
 

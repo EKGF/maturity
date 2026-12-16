@@ -31,8 +31,8 @@ The dataset metadata contains information about
 - licensing (how the data can be used and by whom; pricing)
 - data sharing agreements
 - Snapshot vs dynamically updated (snapshot possibly for legal reasons)
-- Compliance with [FAIR principles](https://principles.ekgf.org/fair/)
-  (encompassed by [EKG Principles](https://principles.ekgf.org/principle/#__tabbed_1_2))
+- Compliance with [FAIR principles](https://ekgf.org/principles/fair/)
+  (encompassed by [EKG Principles](https://ekgf.org/principles/principle/#__tabbed_1_2))
 - accessibility/security 
 - privacy (especially for personal data, need for masking/encryption)
 - sensitivity (e.g. financial)
@@ -46,5 +46,5 @@ The dataset metadata contains information about
 - provenance e.g. source systems, lineage, derivation, processing, machine learning, simulation
 - datasets usable for ML training data (check semantic tagging for relational data)  
 
-See also [Self-describing Dataset (SDD)](https://principles.ekgf.org/vocab/sdd/).
+See also [Self-describing Dataset (SDD)](https://ekgf.org/principles/vocab/sdd/).
 

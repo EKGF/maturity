@@ -13,7 +13,7 @@
 
 ## Maturity Level 2
 
-- [ ] [_Use case tree(s) (UCTs)_](https://method.ekgf.org/concept/use-case-tree) is/are defined, 
+- [ ] [_Use case tree(s) (UCTs)_](https://ekgf.org/method/concept/use-case-tree) is/are defined, 
       standardized, and implemented
 - [ ] All upstream data sources are linked to the _authorized systems of record (SORs)_ and 
       distribution points

@@ -5,11 +5,11 @@
 
 # Articles
 
-- [Value proposition of EKG](https://maturity.ekgf.org/article/value-proposition-of-ekg/)
-- [Modularity](https://method.ekgf.org/objective/modularity/)
-- [Interoperability](https://method.ekgf.org/objective/interoperability/)
-- [What is Business Strategy?](https://maturity.ekgf.org/article/business-strategy/)
-- [Enterprise Architecture](https://maturity.ekgf.org/article/enterprise-architecture/)
-- [Business Operating Model](https://maturity.ekgf.org/article/operating-model/)
+- [Value proposition of EKG](https://ekgf.org/maturity/article/value-proposition-of-ekg/)
+- [Modularity](https://ekgf.org/method/objective/modularity/)
+- [Interoperability](https://ekgf.org/method/objective/interoperability/)
+- [What is Business Strategy?](https://ekgf.org/maturity/article/business-strategy/)
+- [Enterprise Architecture](https://ekgf.org/maturity/article/enterprise-architecture/)
+- [Business Operating Model](https://ekgf.org/maturity/article/operating-model/)
 
 

@@ -2,7 +2,7 @@
 
     Work in progress
 
-- Have the underlying [principles](https://principles.ekgf.org/principle/) (and challenges)
+- Have the underlying [principles](https://ekgf.org/principles/principle/) (and challenges)
   of data management been established and accepted by involved stakeholders
 - Does the _office of data management (ODM)_ have authority to enforce adherence to policy
 - Has the data management funding model been established and implemented
