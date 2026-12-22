@@ -14,7 +14,7 @@ This document will refer---for each capability---to the five maturity levels.
 ### Business
 
 - Stakeholders recognize business opportunities in scaling and
-  amplifying capabilities through [EKG use cases](https://ekgf.org/catalog/use-case/).
+  amplifying capabilities through [EKG use cases](https://ekgf.org/catalog/uc/).
 - The first internal champion is seeking to socialize strategic use cases,
   supports innovation, and is willing to take on the disruption challenge.
 

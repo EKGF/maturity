@@ -43,7 +43,7 @@ EKG Matrix plot identifies Dimension/Pillar Maturity Levels:  2, 2, 3, 3, 2, 2
 | xXx | xXx |     |     | xXx | xXx |
 |     |     |     |     |     |     |
 
-Business Use Case – [**Merger and Acquisition Evaluation and Integration**](https://ekgf.org/catalog/use-case/other/merger-and-acquisition-evaluation-and-integration/)<br/>
+Business Use Case – [**Merger and Acquisition Evaluation and Integration**](https://ekgf.org/catalog/uc/use-case/merger-and-acquisition-evaluation-and-integration/)<br/>
 EKG Matrix plot identifies Dimension/Pillar Maturity Levels:  3, 3, 4, 3, 3, 3
 
 | D/P | D/P | D/P | D/P | D/P | D/P |
@@ -53,7 +53,7 @@ EKG Matrix plot identifies Dimension/Pillar Maturity Levels:  3, 3, 4, 3, 3, 3
 |     |     |     |     |     |     |
 |     |     |     |     |     |     |
 
-Business Use Case – [**Identify Redundant Vendor Contracts**](https://ekgf.org/catalog/use-case/other/identify-redundant-vendor-contracts/)<br/>
+Business Use Case – [**Identify Redundant Vendor Contracts**](https://ekgf.org/catalog/uc/use-case/identify-redundant-vendor-contracts/)<br/>
 EKG Matrix plot identifies Dimension/Pillar Maturity Levels:  3, 3, 3, 3, 4, 3 
 
 | D/P | D/P | D/P | D/P | D/P | D/P |
