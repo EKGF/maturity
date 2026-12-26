@@ -7,10 +7,7 @@ PREVIEW_PORT ?= 8000
 all: docs-build
 
 docs-build:
-	$(GRAPHARCH) publication build-site --strict=warning \
-		--source . --definitions .grapharch/project.ttl \
-		--project urn:ekg-maturity --target urn:ekg-maturity:website \
-		--output-root "$(OUTPUT_ROOT)"
+	$(GRAPHARCH) build --strict=warning --output "$(OUTPUT_ROOT)"
 
 docs-serve: docs-build
 	$(PYTHON) -m http.server --directory "$(OUTPUT_ROOT)/maturity" "$(PREVIEW_PORT)"
