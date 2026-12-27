@@ -43,7 +43,7 @@
     ga:profile <urn:ekg-maturity:profile> ;
     ga:renderer ga:WebsiteRenderer ;
     ga:destination "maturity" ;
-    ga:thisVersion <https://ekgf.org/maturity/> .
+    ga:publicationUrl <https://ekgf.org/maturity/> .
 <urn:ekg-maturity:scope> a ga:Scope .
 <urn:ekg-maturity:profile> a ga:Profile ;
     ga:omitChapter ga:DataChapter ;
