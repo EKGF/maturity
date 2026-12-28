@@ -1,5 +1,6 @@
 @prefix ga: <https://ekgf.org/ontology/grapharch#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix artgov: <https://ekgf.org/ontology/artifact-governance#> .
 
 # Production configuration for maturity.ekgf.org.
 <urn:ekg-maturity> a ga:Project ;
@@ -135,3 +136,7 @@
 <urn:ekg-maturity:github-contributors> a ga:CollectorUse ;
     ga:collectorType ga:GitHubContributorCollector ;
     ga:source "https://api.github.com/" .
+
+# Family "Method", described in https://github.com/EKGF/.github/blob/main/.grapharch/families.ttl
+<https://github.com/EKGF/maturity> a artgov:Repository ;
+    artgov:inFamily <urn:uuid:dbac5496-b145-41ca-8162-6e95a912ec6f> .
