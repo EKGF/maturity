@@ -8,7 +8,7 @@
     ga:repository <https://github.com/EKGF/maturity> ;
     ga:contentSource "docs" ;
     ga:includeRoot "." ;
-    ga:excludeSourcePath "pillar", "diagrams/out", "assets/sa.svg", "intro/overview.md" ;
+    ga:excludeSourcePath "diagrams/out", "assets/sa.svg", "intro/overview.md" ;
     ga:target <urn:ekg-maturity:website> ;
     ga:documentor <urn:ekg-maturity:model-pages>, <urn:ekg-maturity:overview> ;
     ga:collector <urn:ekg-maturity:nav>, <urn:ekg-maturity:diagram:maturity-model>,
